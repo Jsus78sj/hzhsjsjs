@@ -1,0 +1,48 @@
+name: dfkz_finder
+description: DFKZ Finder - Movie & Series search app
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  dio: ^5.4.3
+  flutter_riverpod: ^2.5.1
+  cached_network_image: ^3.3.1
+  url_launcher: ^6.2.6
+  google_fonts: ^6.2.1
+  video_player: ^2.9.0
+  chewie: ^1.8.5
+  webview_flutter: ^4.9.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  flutter_launcher_icons: ^0.14.1
+  flutter_native_splash: ^2.4.1
+
+flutter:
+  uses-material-design: true
+
+# dart run flutter_launcher_icons
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: false
+  image_path: "assets/icon/icon.png"
+  min_sdk_android: 21
+  adaptive_icon_background: "assets/icon/icon_bg.png"
+  adaptive_icon_foreground: "assets/icon/icon_fg.png"
+
+# dart run flutter_native_splash:create
+flutter_native_splash:
+  color: "#0E0E14"
+  image: "assets/icon/icon_fg.png"
+  android_12:
+    color: "#0E0E14"
+    image: "assets/icon/icon_fg.png"
